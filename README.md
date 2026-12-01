@@ -6,7 +6,7 @@ Doc_Verify is a Semester VI engineering team project focused on document authent
 
 ## Live Application
 
-https://news-ai-summarization.netlify.app/](https://document-verification1.vercel.app/
+https://document-verification1.vercel.app/
 
 ## Features
 
