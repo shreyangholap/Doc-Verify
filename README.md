@@ -4,6 +4,10 @@
 
 Doc_Verify is a Semester VI engineering team project focused on document authenticity, integrity and verification using blockchain technology. The system aims to reduce document fraud and simplify verification through cryptographic hashing and blockchain-backed records.
 
+## Live Application
+
+https://news-ai-summarization.netlify.app/](https://document-verification1.vercel.app/
+
 ## Features
 
 - User authentication interface
